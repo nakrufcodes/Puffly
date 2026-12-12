@@ -7,12 +7,9 @@ Tasks show up as little clouds. Click a task to mark it done, click the x to del
 ## Features
 
 - Add tasks
-- Press Enter to add fast
-- Click a task to mark it done
-- Delete tasks
-- Filter tasks (all / open / done)
-- Progress counter
-- Tasks are saved on the computer
+- Click a task to remove it when you're done
+- Task counter
+- Tasks are saved on your computer
 
 ## Tech
 
