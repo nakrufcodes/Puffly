@@ -2,7 +2,7 @@
 
 Puffly is a simple desktop to-do app I made with WPF.
 
-Tasks show up as little clouds. Click a task to mark it done, click the x to delete it.
+Tasks show up as little clouds. Click a task to remove it when you're done.
 
 ## Features
 
