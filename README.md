@@ -29,3 +29,5 @@ Tasks are saved in a `tasks.json` file in the app data folder of Windows.
 ## Why I made this
 
 This is a small student portfolio project to practice C# and WPF.
+
+<img width="878" height="630" alt="Ekran görüntüsü 2026-12-13 025436" src="https://github.com/user-attachments/assets/1b43cf19-7b26-4ed3-bd21-8fdb61fac1d8" />
